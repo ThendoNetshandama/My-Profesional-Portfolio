@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#161616">
+<title>Contact — Thendo Netshandama</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+
+<nav>
+  <div class="wrap inner">
+    <a href="index.html" class="logo">Thendo Netshandama</a>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="skills.html">Skills</a>
+      <a href="certifications.html">Certifications</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu">&#9776;</button>
+  </div>
+</nav>
+
+<div class="page-header">
+  <div class="wrap">
+    <h1>Let&rsquo;s get in touch.</h1>
+    <p>Open to cloud &amp; data science/engineering roles, freelance projects, and consulting through Zaliyah Consulting Agency.</p>
+  </div>
+</div>
+
+<section id="contact" style="border-bottom:none;">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div class="wizard reveal">
+        <div class="wiz-progress" id="wizProgress">Step 1 of 4</div>
+
+        <div class="wiz-step active" data-step="1">
+          <div class="wiz-q">What kind of project would you like me to craft?</div>
+          <div class="wiz-options" data-field="project">
+            <button class="wiz-opt">Data Platform / Dashboard</button>
+            <button class="wiz-opt">Cloud Engineering</button>
+            <button class="wiz-opt">Full-Stack Web App</button>
+            <button class="wiz-opt">Consulting / Other</button>
+          </div>
+        </div>
+
+        <div class="wiz-step" data-step="2">
+          <div class="wiz-q">What&rsquo;s the budget range?</div>
+          <div class="wiz-options" data-field="budget">
+            <button class="wiz-opt">Under R5K</button>
+            <button class="wiz-opt">R5K &ndash; R10K</button>
+            <button class="wiz-opt">R10K &ndash; R20K</button>
+            <button class="wiz-opt">R20K &ndash; R30K</button>
+            <button class="wiz-opt">R30K+</button>
+          </div>
+        </div>
+
+        <div class="wiz-step" data-step="3">
+          <div class="wiz-q">How did you hear about Zaliyah Consulting?</div>
+          <div class="wiz-options" data-field="source">
+            <button class="wiz-opt">Google</button>
+            <button class="wiz-opt">LinkedIn</button>
+            <button class="wiz-opt">Social Media</button>
+            <button class="wiz-opt">A referral</button>
+            <button class="wiz-opt">One of the projects</button>
+          </div>
+        </div>
+
+        <div class="wiz-step" data-step="4">
+          <div class="wiz-q">Tell us a bit about the project.</div>
+          <form class="wiz-fields" id="contactForm">
+            <div class="field"><label for="cname">Full name</label><input id="cname" required></div>
+            <div class="field"><label for="cemail">Email address</label><input id="cemail" type="email" required></div>
+            <div class="field"><label for="cmsg">Project description</label><textarea id="cmsg" rows="4" required></textarea></div>
+          </form>
+        </div>
+
+        <div class="wiz-done" id="wizDone">
+          <h3>Sweet &mdash; we&rsquo;ll be in touch.</h3>
+          <p>Your enquiry has been captured. I&rsquo;ll get back to you at the email you provided, usually within 24&ndash;48 hours.</p>
+        </div>
+
+        <div class="wiz-nav" id="wizNav">
+          <button class="wiz-back" id="wizBack" style="visibility:hidden;">&larr; Back</button>
+          <button class="btn btn-primary" id="wizNext">Continue &rarr;</button>
+        </div>
+      </div>
+
+      <div class="contact-side">
+        <div class="contact-row">
+          <div class="ic">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2"/>
+              <polyline points="2,4 12,13 22,4"/>
+            </svg>
+          </div>
+          <div><div class="k"></div><div class="v"><a href="mailto:tnetshandama90@gmail.com">tnetshandama90@gmail.com</a></div></div>
+        </div>
+        <div class="contact-row">
+          <div class="ic">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="3"/>
+              <line x1="7" y1="10" x2="7" y2="17"/>
+              <circle cx="7" cy="7" r="0.8" fill="currentColor" stroke="none"/>
+              <line x1="11" y1="10" x2="11" y2="17"/>
+              <path d="M11 13.5c0-1.38 1.12-2.5 2.5-2.5S16 12.12 16 13.5V17"/>
+            </svg>
+          </div>
+          <div><div class="k"></div><div class="v"><a href="https://linkedin.com/in/thendo-netshandama" target="_blank" rel="noopener">linkedin.com/in/thendo-netshandama</a></div></div>
+        </div>
+        <div class="contact-row">
+          <div class="ic">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M9 19c-4.286 1.35-4.286-2.55-6-3m12 5v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7a5.44 5.44 0 00-1.5-3.75 5.07 5.07 0 00-.09-3.77S16.18 3.6 12 6.03a13.15 13.15 0 00-7 0C0.82 3.6 0.09 4.97 0.09 4.97a5.07 5.07 0 00-.09 3.77 5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7a3.37 3.37 0 00-.94 2.58V22" transform="translate(3,1)"/>
+            </svg>
+          </div>
+          <div><div class="k"></div><div class="v"><a href="https://github.com/ThendoNetshandama" target="_blank" rel="noopener">github.com/ThendoNetshandama</a></div></div>
+        </div>
+        <div class="contact-row">
+          <div class="ic">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
+              <circle cx="12" cy="9" r="2.5"/>
+            </svg>
+          </div>
+          <div><div class="k"></div><div class="v">Pretoria, South Africa</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="wrap">
+  <span>&copy; <span id="yr"></span> Thendo Netshandama &middot; Zaliyah Consulting Agency</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
