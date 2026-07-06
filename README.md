@@ -83,14 +83,3 @@ This portfolio is designed to present Thendo Netshandama as a professional Cloud
 ---
 
 ## 📁 Project Structure
-portfolio/
-├── index.html # Home page
-├── skills.html # Skills page
-├── certifications.html # Certifications page
-├── projects.html # Projects page
-├── contact.html # Contact page
-├── styles.css # Global styles
-├── script.js # All JavaScript functionality
-├── photo.png # Profile photo (replace with your own)
-├── Thendo_Netshandama_ATS_Master_CV.pdf # Resume download
-└── README.md # This file
